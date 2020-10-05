@@ -3,9 +3,11 @@
 ![](https://github.com/egony/MODKAM-CO2-SENSOR/blob/main/images/Sensor_CO2_with_UART.jpg)
 
 Модификация платы созданы на основе схемы [оригинального датчика](https://modkam.ru/?p=1715).
-Поэтому:
-1. Блабла.
-2. Могут работать как с USB-A, так и с micro-USB.
+
+Отличия:
+1. Плата может работать как с ZigBee модулем, так и через UART (НЕ ОДНОВРЕМЕННО, или-или). Режим UART нужен для работы с [программным обеспечением Senseair](https://senseair.com/support/download/software) - через него можно калибровать датчики S8 и сбрасывать их к заводским значениям.
+2. Датчик CO2 устанавливается "вверх ногами".
+3. Датчик температуры и давления BME280 исключен - это не DIY.
 
 ![](https://github.com/egony/MODKAM-CO2-SENSOR/blob/main/images/Sensor_CO2.jpg)
 
