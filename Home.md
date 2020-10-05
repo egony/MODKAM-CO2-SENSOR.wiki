@@ -10,6 +10,7 @@
 3. Датчик температуры и давления BME280 исключен - это не DIY.
 4. Светодиоды уровня CO2 перенесены в сторону антенны zigbee модуля.
 5. Исключена кнопка калибровки, ибо нефиг туда лезть. Если очень хочется проблем - есть два контакта, помеченные CAL.
+6. Стандартный [для прошлых изделий] размер посадочных мест под Debug разьем.
 
 ![](https://github.com/egony/MODKAM-CO2-SENSOR/blob/main/images/Sensor_CO2.jpg)
 ![](https://github.com/egony/MODKAM-CO2-SENSOR/blob/main/images/Sensor_CO2_sch.png)
