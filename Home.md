@@ -12,6 +12,6 @@
 5. Исключена кнопка калибровки, ибо нефиг туда лезть. Если очень хочется проблем - есть два контакта, помеченные CAL.
 
 ![](https://github.com/egony/MODKAM-CO2-SENSOR/blob/main/images/Sensor_CO2.jpg)
-![](https://github.com/egony/MODKAM-CO2-SENSOR/blob/main/images/Sensor_CO2_sch.jpg)
+![](https://github.com/egony/MODKAM-CO2-SENSOR/blob/main/images/Sensor_CO2_sch.png)
 
 [Герберы](https://github.com/egony/MODKAM-CO2-SENSOR/raw/main/files/CO2_Sensor_egony_rev1.3.zip) этой платы.
